@@ -1,0 +1,13 @@
+{
+  "name": "The Oil Shelf",
+  "short_name": "Oil Shelf",
+  "description": "Elaine's essential oils — what's on hand and what each is good for.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eff7f1",
+  "theme_color": "#2e7d5b",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

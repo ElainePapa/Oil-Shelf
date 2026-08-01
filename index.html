@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Oil Shelf</title>
+  <meta name="description" content="Elaine's essential oils — what's on hand and what each is good for.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#2e7d5b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1 id="hero-title">The Oil Shelf 🌿</h1>
+    <p class="tag">Your essential oils — what's on hand &amp; what each is good for</p>
+    <input id="search" type="search" placeholder="Search an ailment or an oil — “headache”, “sleep”, “lavender”…" autocomplete="off">
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-tab="ailments">🩹 Ailments</button>
+      <button class="tab" data-tab="oils">🧴 My Oils</button>
+      <button class="tab" data-tab="safety">⚠️ Safety</button>
+    </nav>
+  </header>
+  <main id="view"></main>
+  <footer class="foot">
+    <p>Traditional aromatherapy uses — not medical advice. For anything persistent or serious, see your doctor. 💛</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
